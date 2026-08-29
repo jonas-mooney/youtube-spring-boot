@@ -20,10 +20,10 @@ public class UserRepositoryTests {
     @Test
     public void testAddNew() {
         User user = new User();
-        user.setEmail("ricky@example.com");
-        user.setPassword("987654321");
-        user.setFirstName("Ricky");
-        user.setLastName("Baker");
+        user.setEmail("kennyg@example.com");
+        user.setPassword("1326459780");
+        user.setFirstName("Kenny");
+        user.setLastName("G");
 
         User savedUser = repo.save(user);
 
