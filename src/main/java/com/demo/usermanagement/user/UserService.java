@@ -26,4 +26,12 @@ public class UserService {
         }
         throw new UserPrincipalNotFoundException("Could not find any users with ID " + id);
     }
+
+    public void delete(Integer id) throws UserPrincipalNotFoundException {
+        Long count = repo.countById(id);
+        if (count == null || count == 0) {
+            throw new UserPrincipalNotFoundException("Could not find any users with ID " + id);
+        }
+        repo.deleteById(id);
+    }
 }
